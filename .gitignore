@@ -1,0 +1,36 @@
+#virtual environment
+.venv/
+venv/
+env/
+
+#environment variables and secrets 
+.env
+.env.local
+.streamlit/secrets.toml
+
+#python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+#local vector database & large raw datasets
+data/chroma_db/
+data/raw/*
+!data/raw/.gitkeep
+
+#Temporary uploads & logs
+*.logstmp/
+uploads
+
+#IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

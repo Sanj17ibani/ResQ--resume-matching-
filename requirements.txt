@@ -1,0 +1,32 @@
+# =============================================================================
+# ResQ — Python Dependencies
+# Verified modern, actively maintained packages (Python 3.11+)
+# =============================================================================
+
+# --- Frontend & Visualization ---
+streamlit>=1.40.0
+plotly>=5.24.0
+pandas>=2.2.0
+
+# --- Configuration & Data Validation ---
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+
+# --- Google Gemini API (Official Current SDK — replaces deprecated google-generativeai) ---
+google-genai>=1.0.0
+
+# --- Document Parsing & NLP ---
+PyMuPDF>=1.24.0
+python-docx>=1.1.2
+spacy>=3.8.0
+
+# --- Embeddings, Vector Database & Hybrid Retrieval ---
+sentence-transformers>=3.3.0
+chromadb>=0.6.0
+rank-bm25>=0.2.2
+scikit-learn>=1.5.0
+numpy>=1.26.0,<3.0.0
+
+# --- Testing ---
+pytest>=8.3.0

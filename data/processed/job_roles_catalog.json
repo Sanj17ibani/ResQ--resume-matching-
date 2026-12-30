@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "description": "Curated synthetic role catalog for explainable job-role recommendations.",
+  "roles": [
+    {
+      "role_title": "Applied NLP & RAG Engineer",
+      "level": "Mid-Level",
+      "required_skills": ["Python", "SQL", "Natural Language Processing", "RAG", "Vector Databases", "Docker", "FastAPI"],
+      "preferred_skills": ["Kubernetes", "AWS"],
+      "focus": "Building grounded document search, LLM, and explainable retrieval workflows."
+    },
+    {
+      "role_title": "Machine Learning Engineer",
+      "level": "Mid-Level",
+      "required_skills": ["Python", "PyTorch", "scikit-learn", "SQL", "Docker"],
+      "preferred_skills": ["FastAPI", "AWS", "Kubernetes"],
+      "focus": "Training, evaluating, and deploying production machine learning models."
+    },
+    {
+      "role_title": "Junior Data Scientist",
+      "level": "Entry / Junior",
+      "required_skills": ["Python", "SQL", "PostgreSQL", "scikit-learn"],
+      "preferred_skills": ["Natural Language Processing", "Docker", "AWS"],
+      "focus": "Predictive modeling, experimentation, and translating findings into insights."
+    },
+    {
+      "role_title": "Data Analyst / BI Engineer",
+      "level": "Entry / Mid-Level",
+      "required_skills": ["Python", "SQL", "MySQL", "Streamlit"],
+      "preferred_skills": ["PostgreSQL", "scikit-learn"],
+      "focus": "SQL analytics, cohort reporting, KPI dashboards, and business storytelling."
+    },
+    {
+      "role_title": "Python Backend Engineer",
+      "level": "Mid-Level",
+      "required_skills": ["Python", "FastAPI", "PostgreSQL", "SQL", "Docker"],
+      "preferred_skills": ["Kubernetes", "AWS"],
+      "focus": "Designing scalable REST APIs, databases, and containerized services."
+    },
+    {
+      "role_title": "AI Application Developer",
+      "level": "Entry / Mid-Level",
+      "required_skills": ["Python", "Large Language Models", "RAG", "Streamlit", "FastAPI"],
+      "preferred_skills": ["Vector Databases", "Docker"],
+      "focus": "Rapidly shipping interactive LLM-powered apps and internal AI tools."
+    },
+    {
+      "role_title": "Frontend Engineer (React)",
+      "level": "Mid-Level",
+      "required_skills": ["React", "TypeScript", "JavaScript"],
+      "preferred_skills": ["Docker", "Streamlit"],
+      "focus": "Building accessible, fast, responsive single-page web applications."
+    },
+    {
+      "role_title": "MLOps / Cloud Platform Engineer",
+      "level": "Mid-Level",
+      "required_skills": ["Python", "Docker", "Kubernetes", "AWS"],
+      "preferred_skills": ["FastAPI", "PostgreSQL"],
+      "focus": "CI/CD, container orchestration, monitoring, and cloud ML infrastructure."
+    }
+  ]
+}

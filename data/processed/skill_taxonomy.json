@@ -1,0 +1,241 @@
+{
+  "version": "1.0.0",
+  "description": "Curated canonical skill taxonomy distinguishing true aliases from related transferable skills.",
+  "skills": [
+    {
+      "canonical": "Python",
+      "category": "Programming Language",
+      "aliases": [
+        "python3",
+        "py",
+        "python programming"
+      ],
+      "related_transferable": [
+        "R",
+        "Scala",
+        "Go"
+      ]
+    },
+    {
+      "canonical": "Natural Language Processing",
+      "category": "AI / Machine Learning",
+      "aliases": [
+        "nlp",
+        "text mining",
+        "computational linguistics",
+        "text processing"
+      ],
+      "related_transferable": [
+        "Large Language Models",
+        "Transformers",
+        "Information Retrieval"
+      ]
+    },
+    {
+      "canonical": "Large Language Models",
+      "category": "AI / Machine Learning",
+      "aliases": [
+        "llm",
+        "llms",
+        "generative ai",
+        "genai",
+        "foundation models"
+      ],
+      "related_transferable": [
+        "Natural Language Processing",
+        "RAG",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "canonical": "RAG",
+      "category": "AI / Machine Learning",
+      "aliases": [
+        "retrieval-augmented generation",
+        "retrieval augmented generation",
+        "hybrid rag"
+      ],
+      "related_transferable": [
+        "Vector Databases",
+        "Information Retrieval",
+        "Large Language Models"
+      ]
+    },
+    {
+      "canonical": "PyTorch",
+      "category": "ML Framework",
+      "aliases": [
+        "torch",
+        "pytorch lightning"
+      ],
+      "related_transferable": [
+        "TensorFlow",
+        "JAX",
+        "Keras"
+      ]
+    },
+    {
+      "canonical": "TensorFlow",
+      "category": "ML Framework",
+      "aliases": [
+        "tf",
+        "tf2",
+        "tensorflow 2"
+      ],
+      "related_transferable": [
+        "PyTorch",
+        "Keras",
+        "JAX"
+      ]
+    },
+    {
+      "canonical": "scikit-learn",
+      "category": "ML Framework",
+      "aliases": [
+        "sklearn",
+        "scikit learn"
+      ],
+      "related_transferable": [
+        "XGBoost",
+        "LightGBM",
+        "Statsmodels"
+      ]
+    },
+    {
+      "canonical": "SQL",
+      "category": "Database",
+      "aliases": [
+        "structured query language",
+        "sql queries"
+      ],
+      "related_transferable": [
+        "PostgreSQL",
+        "MySQL",
+        "SQLite"
+      ]
+    },
+    {
+      "canonical": "PostgreSQL",
+      "category": "Database",
+      "aliases": [
+        "postgres",
+        "psql"
+      ],
+      "related_transferable": [
+        "MySQL",
+        "SQL",
+        "SQLite"
+      ]
+    },
+    {
+      "canonical": "MySQL",
+      "category": "Database",
+      "aliases": [
+        "mariadb"
+      ],
+      "related_transferable": [
+        "PostgreSQL",
+        "SQL",
+        "SQLite"
+      ]
+    },
+    {
+      "canonical": "Docker",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "docker containers",
+        "containerization",
+        "dockerfile"
+      ],
+      "related_transferable": [
+        "Kubernetes",
+        "Podman",
+        "CI/CD"
+      ]
+    },
+    {
+      "canonical": "Kubernetes",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "k8s",
+        "helm",
+        "container orchestration"
+      ],
+      "related_transferable": [
+        "Docker",
+        "AWS",
+        "Terraform"
+      ]
+    },
+    {
+      "canonical": "FastAPI",
+      "category": "Backend Framework",
+      "aliases": [
+        "fast api"
+      ],
+      "related_transferable": [
+        "Flask",
+        "Django",
+        "REST APIs"
+      ]
+    },
+    {
+      "canonical": "Streamlit",
+      "category": "Frontend / Data Apps",
+      "aliases": [
+        "streamlit cloud"
+      ],
+      "related_transferable": [
+        "Gradio",
+        "Dash",
+        "React"
+      ]
+    },
+    {
+      "canonical": "Vector Databases",
+      "category": "Database",
+      "aliases": [
+        "chromadb",
+        "chroma",
+        "faiss",
+        "pinecone",
+        "qdrant",
+        "weaviate",
+        "vector store"
+      ],
+      "related_transferable": [
+        "Elasticsearch",
+        "Information Retrieval",
+        "RAG"
+      ]
+    },
+    {
+      "canonical": "AWS",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "amazon web services",
+        "aws cloud",
+        "ec2",
+        "s3",
+        "sagemaker"
+      ],
+      "related_transferable": [
+        "GCP",
+        "Azure"
+      ]
+    },
+    {
+      "canonical": "React",
+      "category": "Frontend",
+      "aliases": [
+        "reactjs",
+        "react.js"
+      ],
+      "related_transferable": [
+        "Vue.js",
+        "Angular",
+        "TypeScript"
+      ]
+    }
+  ]
+}
